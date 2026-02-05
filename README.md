@@ -40,9 +40,13 @@ O **JustNow Analytics** é uma solução completa para otimizar o processo de co
 - **Integração AI**: OpenRouter API (Conexão com LLMs avançados)
 - **Deploy**: Preparado para Vercel
 
-## 📸 Screenshots
+## 📸 Video
 
-*(Interface moderna com design limpo e responsivo)*
+
+
+
+https://github.com/user-attachments/assets/e3776b9b-065f-4670-a30b-5aaa329f923f
+
 
 ---
 
