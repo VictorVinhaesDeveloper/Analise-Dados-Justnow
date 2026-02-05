@@ -43,55 +43,8 @@ O **JustNow Analytics** é uma solução completa para otimizar o processo de co
 ## 📸 Video
 
 
-
-
 https://github.com/user-attachments/assets/e3776b9b-065f-4670-a30b-5aaa329f923f
 
-
----
-
-## 🚀 Como Rodar Localmente
-
-1. **Clone o repositório**
-   ```bash
-   git clone https://github.com/VictorVinhaesDeveloper/Analise-Dados-Justnow.git
-   cd Analise-Dados-Justnow
-   ```
-
-2. **Crie um ambiente virtual**
-   ```bash
-   python -m venv venv
-   # Windows
-   .\venv\Scripts\activate
-   # Linux/Mac
-   source venv/bin/activate
-   ```
-
-3. **Instale as dependências**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Configure as Variáveis de Ambiente**
-   Crie um arquivo `.env` na raiz e adicione:
-   ```env
-   DATABASE_URL=sua_string_de_conexao_neon_postgres
-   OPENROUTER_API_KEY=sua_chave_api_openrouter
-   ```
-
-5. **Execute o projeto**
-   ```bash
-   python app.py
-   ```
-   Acesse `http://localhost:5000` no seu navegador.
-
----
-
-## ☁️ Deploy
-
-O projeto conta com configuração `vercel.json` pronta para deploy na **Vercel**. Basta importar o repositório e configurar as variáveis de ambiente no painel da Vercel.
-
----
 
 <p align="center">
   Desenvolvido com 💙 por Victor Vinhaes
